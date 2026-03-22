@@ -1,0 +1,40 @@
+plugins:
+  - name : "testp"
+    package : "testp"
+    url : "/app/test_plugin"
+    enabled : true
+  - name : "phi_local"
+    package : "phi_local"
+    url : "/app/session_bot_phi_local"
+    enabled : false
+  - name : "phi_local"
+    package : "phi_local"
+    url : "https://github.com/mauceri/session_bot_phi_local"
+    enabled : true
+  - name : "signets"
+    package : "signets"
+    url : "https://github.com/mauceri/session_bot_signets"
+    enabled : false
+  - name : "collect"
+    package : "collect"
+    url : "https://github.com/mauceri/session_bot_collect"
+    enabled : true
+    keep : true
+    default : true
+  # - name : "commandes"
+  #   package : "amicus_bot_commandes"
+  #   url : "https://github.com/mauceri/amicus_bot_commandes"
+  #   enabled : false
+  # - name : "raconte_moi_une_histoire"
+  #   package : "amicus_bot_raconte_une_histoire"
+  #   url : "https://github.com/mauceri/amicus_bot_raconte_une_histoire"
+  #   enabled : false
+  # - name : "amicus_rag"
+  #   package : "amicus_rag"
+  #   url : "https://github.com/mauceri/amicus_rag"
+  #   enabled : false
+  # - name : "comm.plugin"
+  #   package : "mandata-amici"
+  #   url : "https://github.com/mauceri/mandata-amici"
+  #   enabled : true
+  
